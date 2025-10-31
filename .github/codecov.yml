@@ -2,7 +2,7 @@
 # tell it where to look
 comment: false
 
-codecov:
+codecov: 
   notify:
     require_ci_to_pass: no
 
